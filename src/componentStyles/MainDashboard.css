@@ -1,0 +1,92 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Fundamental para que el padding no sume tamaño */
+}
+
+body, html{
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Prohíbe el scroll */
+  background: linear-gradient(135deg, #04f5ff 0%, #00ff85 30%, #38003c 75%);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.dashboard-container {
+  width: 100%;
+  height: 100vh; /* Ocupa exactamente el alto de pantalla */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Espaciado entre elementos */
+}
+
+/* src/assets/componentStyles/MainDashboard.css */
+
+.title-card {
+  display: flex;
+  flex-direction: row;      /* Fuerza a que los elementos se alineen horizontalmente */
+  align-items: center;      /* Centra verticalmente el logo con el texto */
+  justify-content: center;  /* Centra el grupo completo en el medio de la banda */
+  gap: 70px;                /* Espacio horizontal entre logo y h1 */
+  padding: 0 20px;
+  width: 100%;
+  height: 12vh;
+  box-sizing: border-box;
+}
+
+.pl-logo {
+  height: 75px;             /* Define una altura fija en px para mayor control */
+  width: auto;              /* Mantiene la proporción */
+  flex-shrink: 0;           /* Evita que el logo se haga pequeño si el texto crece */
+  filter: drop-shadow(1px 1px 10px rgba(220, 220, 220, 1));
+}
+
+.title-card h1 {
+  margin: 0;
+  font-size: 2.5rem;          /* Prueba con un tamaño fijo primero para estabilizar */
+  white-space: nowrap;      /* Evita que el texto salte a la línea de abajo */
+  line-height: 1;           /* Alineación perfecta con el logo */
+  color: #38003c;
+  text-shadow: 1px 1px 5px rgba(220, 220, 220, 0.8);
+}
+
+/* Responsivo: Si la pantalla es pequeña, reducimos el espacio */
+@media (max-width: 768px) {
+  .title-card {
+    gap: 15px;
+  }
+  
+  .title-card h1 {
+    font-size: 1.2rem;
+  }
+}
+
+.grid-container {
+  flex: 1; /* Toma todo el espacio restante de la pantalla */
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: 1fr 1fr; /* Divide el espacio restante en dos filas iguales */
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+/* Ajuste de los cuadros para que no se desborden */
+.item-a { grid-column: span 3; }
+.item-b { grid-column: span 3; }
+.item-c { grid-column: span 2; }
+.item-d { grid-column: span 2; }
+.item-e { grid-column: span 2; }
+
+.glass-card.title-card:hover {
+  transform: none;           /* Anula el movimiento hacia arriba */
+  background: rgba(181, 181, 181, 0.2); /* Mantiene el color original sin aclararse */
+  cursor: default;           /* Cambia el cursor para indicar que no es clicable */
+}
+
+/* tarjetas de abajo SI se muevan pero el título se quede quieto, */
+      
+.grid-container .glass-card:hover {
+  transform: translateY(-5px); /* Solo las cartas dentro del grid se mueven */
+}
