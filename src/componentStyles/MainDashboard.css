@@ -9,7 +9,12 @@ body, html{
   width: 100vw;
   height: 100vh;
   overflow: hidden; /* Prohíbe el scroll */
-  background: linear-gradient(135deg, #04f5ff 0%, #00ff85 30%, #38003c 75%);
+  background: linear-gradient(150deg, #B6F400 0%,
+  #7CF400 10%,
+  #3EEA5A 25%,
+  #1FE0A8 65%,
+  #00D6C9 90%,
+  #04f5ff 100%);
   font-family: 'Montserrat', sans-serif;
 }
 
@@ -78,15 +83,3 @@ body, html{
 .item-c { grid-column: span 2; }
 .item-d { grid-column: span 2; }
 .item-e { grid-column: span 2; }
-
-.glass-card.title-card:hover {
-  transform: none;           /* Anula el movimiento hacia arriba */
-  background: rgba(181, 181, 181, 0.2); /* Mantiene el color original sin aclararse */
-  cursor: default;           /* Cambia el cursor para indicar que no es clicable */
-}
-
-/* tarjetas de abajo SI se muevan pero el título se quede quieto, */
-      
-.grid-container .glass-card:hover {
-  transform: translateY(-5px); /* Solo las cartas dentro del grid se mueven */
-}

@@ -2,11 +2,11 @@
 import React from 'react';
 import GlassCard from './GlassCard';
 import logoPL from '../assets/leagues/premierOne.png';
-import estadioIMG from '../assets/mainIcons/estadio.png';
-import posicionesIMG from '../assets/mainIcons/positions.png';
-import managersIMG from '../assets/mainIcons/manager.png';
+import estadioIMG from '../assets/mainIcons/estadioDos.png';
+import posicionesIMG from '../assets/mainIcons/positionsDos.png';
+import managersIMG from '../assets/mainIcons/managerDos.png';
 import teamsIMG from '../assets/mainIcons/teams.png';
-import recordsIMG from '../assets/mainIcons/record.png';
+import recordsIMG from '../assets/mainIcons/recordDos.png';
 import '../componentStyles/MainDashboard.css';
 
 function MainDashboard() {
